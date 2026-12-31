@@ -1,1 +1,1 @@
-{"customSkinJs": "document.title='XSS-VERIFIED'"}
+{"customSkinJs": "alert('XSS-BY-ROBERTO99')"}
